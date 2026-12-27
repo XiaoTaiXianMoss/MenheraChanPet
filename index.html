@@ -25,6 +25,8 @@ img{max-width:100%;height:auto}
   .faq-q{padding:16px 18px;font-size:16px}
   .faq-a p{padding:0 20px 16px;font-size:15px}
   .nav-links{display:none}
+  .repo-links{flex-direction:column}
+  .feedback-grid{grid-template-columns:1fr}
 }
 @media (max-width:380px){
   .dl{padding:18px}
@@ -247,10 +249,49 @@ nav{
 }
 .faq-item.open .faq-a p{opacity:1;transform:none}
 
+/* 仓库链接 */
+.repo-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.repo-link{
+  display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;
+  font-size:13.5px;font-weight:600;background:var(--pink-soft);color:#c2257c;
+  border:1px solid transparent;transition:transform .25s var(--ease),border-color .25s var(--ease);
+}
+.repo-link:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--pink) 40%,transparent)}
+@media (prefers-color-scheme:dark){.repo-link{color:var(--pink-2)}}
+
+/* 鸣谢 / 反馈 */
+.thanks-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:40px}
+.thanks-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;
+             display:flex;flex-direction:column;gap:10px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.thanks-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.thanks-card .tag{font-size:12.5px;font-weight:700;color:var(--pink);letter-spacing:.04em}
+.thanks-card h3{font-size:19px}
+.thanks-card a.url{font-size:14px;color:var(--pink);word-break:break-all}
+.thanks-card a.url:hover{text-decoration:underline}
+
+.feedback-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:40px}
+.feedback-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;
+               display:flex;flex-direction:column;gap:10px}
+.feedback-card .ico{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:21px;
+                    background:linear-gradient(145deg,#ffeef6,#ffd6e9);margin-bottom:6px}
+.feedback-card h3{font-size:19px}
+.feedback-card p{font-size:15px}
+.feedback-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.feedback-link,.copy-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  padding:10px 18px;border-radius:999px;font:inherit;font-size:14.5px;font-weight:600;
+  cursor:pointer;border:1px solid var(--line);background:var(--pink-soft);color:#c2257c;
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease);
+}
+.feedback-link:hover,.copy-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(255,94,168,.18)}
+.copy-btn.copied{background:var(--pink);color:#fff;border-color:transparent}
+@media (prefers-color-scheme:dark){.feedback-link,.copy-btn{color:var(--pink-2)}}
+
 /* 页脚 */
 footer{padding:70px 0 40px;border-top:1px solid var(--line);margin-top:40px}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
-.foot .links{display:flex;gap:22px;font-size:14.5px;color:var(--ink-2)}
+.foot .links{display:flex;gap:22px;font-size:14.5px;color:var(--ink-2);flex-wrap:wrap}
+.foot .links a:hover{color:var(--pink)}
 .foot p{font-size:13.5px;margin-top:18px}
 
 /* 入场动画 */
@@ -270,7 +311,7 @@ footer{padding:70px 0 40px;border-top:1px solid var(--line);margin-top:40px}
   <div class="wrap nav-in">
     <a class="brand" href="#top"><img src="https://raw.githubusercontent.com/XiaoTaiXianMoss/MenheraChanPet/main/art-src/raw-extra/sticker_bunny_up.png" alt="">七濑胡桃 · 桌宠</a>
     <div class="nav-links">
-      <a href="#dl">下载</a><a href="#feat">功能</a><a href="#how">上手</a><a href="#faq">常见问题</a>
+      <a href="#dl">下载</a><a href="#feat">功能</a><a href="#how">上手</a><a href="#faq">常见问题</a><a href="#thanks">鸣谢</a><a href="#feedback">反馈</a>
     </div>
   </div>
 </nav>
@@ -330,6 +371,10 @@ footer{padding:70px 0 40px;border-top:1px solid var(--line);margin-top:40px}
         <div class="sub">
           <b>提示：</b>Windows 可能弹出危险提示，点「更多信息 → 仍要运行」即可。<br>
           文件只在本机运行，不上传任何数据。代码全开源
+        </div>
+        <div class="repo-links">
+          <a class="repo-link" href="https://github.com/XiaoTaiXianMoss/MenheraChanPet" target="_blank" rel="noopener noreferrer">🐙 GitHub 仓库</a>
+          <a class="repo-link" href="https://gitee.com/xiaotaixianmoss/MenheraChanPet" target="_blank" rel="noopener noreferrer">🅶 Gitee 仓库</a>
         </div>
       </div>
     </div>
@@ -447,6 +492,61 @@ footer{padding:70px 0 40px;border-top:1px solid var(--line);margin-top:40px}
   </div>
 </section>
 
+<!-- ===== 鸣谢 ===== -->
+<section class="sec" id="thanks" style="padding-top:20px">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Credits</div>
+      <h2 class="sec-title">感谢相遇。</h2>
+      <p class="sec-lead">胡桃能陪在大家的桌面上，离不开这些社区与伙伴的支持。</p>
+    </div>
+    <div class="thanks-list">
+      <div class="thanks-card rv">
+        <span class="tag">粉丝社区</span>
+        <h3>七濑胡桃粉丝站</h3>
+        <p>感谢粉丝站持续整理与分享胡桃相关的资料和作品。</p>
+        <a class="url" href="https://menherachanfans.eu.org/" target="_blank" rel="noopener noreferrer">https://menherachanfans.eu.org/ ↗</a>
+      </div>
+      <div class="thanks-card rv">
+        <span class="tag">交流社区</span>
+        <h3>QQ 频道</h3>
+        <p>感谢频道里大家的交流、素材分享与热情反馈。</p>
+        <a class="url" href="https://pd.qq.com/s/6no7lv0fu" target="_blank" rel="noopener noreferrer">https://pd.qq.com/s/6no7lv0fu ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 反馈 ===== -->
+<section class="sec" id="feedback" style="padding-top:20px">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Feedback</div>
+      <h2 class="sec-title">有想法，随时告诉我。</h2>
+      <p class="sec-lead">遇到 Bug、想提建议，或想一起把胡桃做得更好，都可以走下面这些渠道。</p>
+    </div>
+    <div class="feedback-grid">
+      <div class="feedback-card rv">
+        <div class="ico">🐙</div>
+        <h3>GitHub 反馈与构建</h3>
+        <p>在仓库提交 Issue 反馈问题或建议，也可以到 Actions 查看自动构建状态。</p>
+        <div class="feedback-actions">
+          <a class="feedback-link" href="https://github.com/XiaoTaiXianMoss/MenheraChanPet/issues" target="_blank" rel="noopener noreferrer">提 Issue ↗</a>
+          <a class="feedback-link" href="https://github.com/XiaoTaiXianMoss/MenheraChanPet/actions" target="_blank" rel="noopener noreferrer">GitHub Actions ↗</a>
+        </div>
+      </div>
+      <div class="feedback-card rv">
+        <div class="ico">💬</div>
+        <h3>QQ 联系</h3>
+        <p>也可以直接加 QQ 反馈问题或聊聊新表情，点击按钮即可复制号码。</p>
+        <div class="feedback-actions">
+          <button class="copy-btn" type="button" data-copy="1328365109" aria-label="复制 QQ 号 1328365109">📋 复制 QQ：1328365109</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== CTA ===== -->
 <section class="sec">
   <div class="wrap" style="text-align:center">
@@ -468,6 +568,9 @@ footer{padding:70px 0 40px;border-top:1px solid var(--line);margin-top:40px}
       </div>
       <div class="links">
         <a href="#dl">下载</a><a href="#feat">功能</a><a href="#faq">常见问题</a>
+        <a href="#thanks">鸣谢</a><a href="#feedback">反馈</a>
+        <a href="https://github.com/XiaoTaiXianMoss/MenheraChanPet" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://gitee.com/xiaotaixianmoss/MenheraChanPet" target="_blank" rel="noopener noreferrer">Gitee</a>
         <a href="https://menherawidght.pages.dev/">小组件版</a>
       </div>
     </div>
@@ -515,6 +618,51 @@ document.querySelectorAll('.rv').forEach(el => io.observe(el));
         var a = item.querySelector('.faq-a');
         if (a) a.style.maxHeight = a.scrollHeight + 'px';
       }
+    });
+  });
+})();
+
+/* 一键复制（Clipboard API + execCommand 兼容本地 file:// 与非 HTTPS 环境） */
+(function () {
+  var buttons = document.querySelectorAll('.copy-btn[data-copy]');
+  if (!buttons.length) return;
+
+  function copyText(text, done) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallback(text)); });
+    } else {
+      done(fallback(text));
+    }
+  }
+
+  function fallback(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  buttons.forEach(function (btn) {
+    var original = btn.textContent;
+    var timer = null;
+    btn.addEventListener('click', function () {
+      copyText(btn.getAttribute('data-copy'), function (ok) {
+        if (!ok) return;
+        btn.classList.add('copied');
+        btn.textContent = '✓ 已复制：' + btn.getAttribute('data-copy');
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(function () {
+          btn.classList.remove('copied');
+          btn.textContent = original;
+        }, 1800);
+      });
     });
   });
 })();
