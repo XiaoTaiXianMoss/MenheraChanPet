@@ -1,0 +1,15 @@
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\bin\Release\net8.0-windows\win-x64\MenheraChanPet.exe
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\bin\Release\net8.0-windows\win-x64\MenheraChanPet.deps.json
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\bin\Release\net8.0-windows\win-x64\MenheraChanPet.runtimeconfig.json
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\bin\Release\net8.0-windows\win-x64\MenheraChanPet.dll
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\App.g.cs
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\MenheraChanPet_MarkupCompile.cache
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\MenheraChanPet.g.resources
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\MenheraChanPet.GeneratedMSBuildEditorConfig.editorconfig
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\MenheraChanPet.AssemblyInfoInputs.cache
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\MenheraChanPet.AssemblyInfo.cs
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\MenheraChanPet.csproj.CoreCompileInputs.cache
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\MenheraChanPet.dll
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\refint\MenheraChanPet.dll
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\MenheraChanPet.genruntimeconfig.cache
+E:\sthcode\pet\MenheraChanPet\windows\MenheraChanPet\obj\Release\net8.0-windows\win-x64\ref\MenheraChanPet.dll

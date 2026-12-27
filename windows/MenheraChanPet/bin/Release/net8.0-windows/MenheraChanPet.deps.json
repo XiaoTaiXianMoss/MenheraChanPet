@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MenheraChanPet/1.0.0": {
+        "runtime": {
+          "MenheraChanPet.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MenheraChanPet/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
